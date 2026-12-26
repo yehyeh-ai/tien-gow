@@ -1,0 +1,11 @@
+{
+  "name": "天九牌",
+  "short_name": "天九牌",
+  "description": "平板全螢幕經典天九骨牌遊戲，含初學者互動教學、新手簡易玩法與進階正統對戰",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#08261e",
+  "theme_color": "#0d3b2e",
+  "lang": "zh-Hant"
+}
