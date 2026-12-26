@@ -463,15 +463,15 @@ button:disabled {
 }
 
 .tut-card--compact {
-  gap: 10px;
-  padding: 14px 20px;
+  gap: 8px;
+  padding: 12px 18px;
 }
 
 .intro-hero {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 30px;
+  gap: 28px;
 }
 
 .intro-origin-tiles {
@@ -488,14 +488,14 @@ button:disabled {
 .intro-title {
   margin: 6px 0 4px;
   font-family: var(--font-serif);
-  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-size: clamp(1.85rem, 3.4vw, 2.8rem);
   color: var(--gold-bright);
   letter-spacing: 0.08em;
 }
 
 .intro-lead {
   margin: 0;
-  font-size: 1.06rem;
+  font-size: 1.02rem;
   line-height: 1.5;
   color: var(--text-sub);
   font-weight: 700;
@@ -504,35 +504,35 @@ button:disabled {
 .origin-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  gap: 16px;
 }
 
 .origin-card {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 18px 20px;
+  gap: 6px;
+  padding: 14px 18px;
   border-radius: var(--radius-md);
   background: rgba(6, 26, 20, 0.72);
   border: 1.5px solid var(--border-gold);
 }
 
 .origin-card__icon {
-  font-size: 1.85rem;
+  font-size: 1.7rem;
   line-height: 1;
 }
 
 .origin-card__title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.32rem;
+  font-size: 1.24rem;
   color: var(--gold-bright);
 }
 
 .origin-card__desc {
   margin: 0;
-  font-size: 1rem;
-  line-height: 1.6;
+  font-size: 0.96rem;
+  line-height: 1.55;
   color: var(--text-sub);
 }
 
@@ -547,18 +547,18 @@ button:disabled {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
 }
 
 .card-tour-stage {
   flex: 1 1 auto;
   min-height: 0;
   display: grid;
-  grid-template-columns: 0.78fr 1.42fr;
-  gap: 24px;
+  grid-template-columns: 0.72fr 1.48fr;
+  gap: 20px;
   align-items: center;
-  padding: 16px 26px;
-  border-radius: 20px;
+  padding: 12px 22px;
+  border-radius: 18px;
   background: radial-gradient(ellipse at 30% 50%, rgba(25, 96, 73, 0.58), rgba(8, 36, 28, 0.84));
   border: 1.5px solid var(--border-gold-strong);
 }
@@ -574,55 +574,55 @@ button:disabled {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .card-tour-info {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .tour-meta-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
 .tour-counter {
-  padding: 5px 14px;
+  padding: 4px 12px;
   border-radius: 999px;
   background: rgba(0, 0, 0, 0.34);
   border: 1px solid rgba(255, 255, 255, 0.16);
   color: var(--gold-bright);
   font-weight: 900;
-  font-size: 0.94rem;
+  font-size: 0.9rem;
 }
 
 .tour-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-size: clamp(1.65rem, 3vw, 2.4rem);
   color: var(--gold-bright);
   letter-spacing: 0.06em;
 }
 
 .tour-points {
   margin: 0;
-  font-size: 1.12rem;
+  font-size: 1.04rem;
   font-weight: 800;
   color: #b7fce2;
 }
 
 .tour-hint {
   margin: 0;
-  font-size: 1.06rem;
-  line-height: 1.55;
+  font-size: 0.98rem;
+  line-height: 1.5;
   color: var(--text-main);
-  padding: 12px 16px;
-  border-radius: 13px;
+  padding: 10px 14px;
+  border-radius: 12px;
   background: rgba(6, 24, 19, 0.62);
   border: 1px solid var(--border-gold);
 }
@@ -631,17 +631,24 @@ button:disabled {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-top: 4px;
+  margin-top: 2px;
   flex-wrap: wrap;
+}
+
+.tour-controls .ctrl-btn--lg,
+.tour-controls .primary-btn {
+  min-height: 46px;
+  padding: 0 20px;
+  font-size: 1rem;
 }
 
 .card-tour-index {
   flex: 0 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 7px;
-  padding: 10px 14px;
-  border-radius: 15px;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 14px;
   background: rgba(6, 24, 19, 0.78);
   border: 1px solid var(--border-gold);
 }
@@ -649,13 +656,13 @@ button:disabled {
 .tour-index-group {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .tour-index-label {
-  min-width: 162px;
-  font-size: 0.88rem;
+  min-width: 152px;
+  font-size: 0.84rem;
   font-weight: 900;
 }
 
@@ -665,17 +672,17 @@ button:disabled {
 .tour-index-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 5px;
   flex: 1 1 auto;
 }
 
 .tour-pill {
-  padding: 5px 11px;
+  padding: 4px 10px;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.09);
   border: 1px solid rgba(255, 255, 255, 0.16);
   color: var(--text-sub);
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 800;
   transition: background 0.14s ease, transform 0.12s ease;
 }
@@ -747,38 +754,38 @@ button:disabled {
   flex: 0 0 auto;
 }
 
-/* 骨牌尺寸：牌面純點數，比例勻稱高清晰 */
+/* 骨牌尺寸：依視窗高度與寬度等比縮放，確保平板全螢幕完整呈現 */
 .domino-tile--xl {
-  width: clamp(106px, 12vw, 138px);
-  height: clamp(198px, 29vh, 256px);
-  padding: 10px;
-  border-radius: 17px;
+  width: clamp(78px, 13.5dvh, 128px);
+  height: clamp(144px, 25dvh, 236px);
+  padding: 9px;
+  border-radius: 16px;
   box-shadow:
-    0 8px 0 var(--tile-edge),
-    0 16px 30px rgba(0, 0, 0, 0.5),
+    0 7px 0 var(--tile-edge),
+    0 14px 26px rgba(0, 0, 0, 0.5),
     inset 0 2px 0 rgba(255, 255, 255, 0.95);
 }
 
 .domino-tile--lg {
-  width: clamp(78px, 9.2vw, 108px);
-  height: clamp(138px, 19.6vh, 186px);
+  width: clamp(72px, 9.2vw, 106px);
+  height: clamp(124px, 18.8dvh, 180px);
 }
 
 .domino-tile--md {
-  width: clamp(66px, 7.2vw, 88px);
-  height: clamp(120px, 16.8vh, 160px);
+  width: clamp(60px, 7vw, 84px);
+  height: clamp(110px, 15.8dvh, 154px);
 }
 
 .domino-tile--sm {
-  width: clamp(54px, 5.8vw, 72px);
-  height: clamp(98px, 13.4vh, 132px);
+  width: clamp(48px, 5.4vw, 66px);
+  height: clamp(88px, 12.2dvh, 122px);
   padding: 5px;
   border-radius: 11px;
 }
 
 .domino-tile--xs {
-  width: clamp(44px, 4.8vw, 56px);
-  height: clamp(82px, 11vh, 106px);
+  width: clamp(42px, 4.6vw, 54px);
+  height: clamp(78px, 10.6dvh, 102px);
   padding: 4px;
   border-radius: 9px;
   box-shadow: 0 4px 0 var(--tile-edge), 0 6px 10px rgba(0, 0, 0, 0.36);
@@ -830,7 +837,8 @@ button:disabled {
 }
 
 .pip {
-  width: 78%;
+  width: 76%;
+  max-height: 76%;
   aspect-ratio: 1 / 1;
   max-width: 19px;
   border-radius: 50%;
@@ -838,7 +846,8 @@ button:disabled {
 }
 
 .pip--large {
-  width: 98%;
+  width: 94%;
+  max-height: 94%;
   max-width: 28px;
 }
 
@@ -1396,10 +1405,10 @@ button.tile-unit:hover:not(:disabled) {
 .tutorial-stage {
   flex: 1 1 auto;
   min-height: 0;
-  padding: 14px 24px;
+  padding: 8px 18px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
   max-width: 1420px;
   width: 100%;
   margin: 0 auto;
@@ -1411,32 +1420,34 @@ button.tile-unit:hover:not(:disabled) {
   min-height: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  padding: 18px 24px;
+  gap: 10px;
+  padding: 12px 18px;
   border-radius: var(--radius-lg);
   background: var(--surface-card);
   border: 1.5px solid var(--border-gold);
   box-shadow: var(--shadow-elevated);
+  overflow-y: auto;
 }
 
 .tut-header {
+  flex: 0 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
 .tut-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.6rem;
+  font-size: 1.42rem;
   color: var(--gold-bright);
 }
 
 .tut-sub {
-  margin: 5px 0 0;
-  font-size: 1.04rem;
+  margin: 3px 0 0;
+  font-size: 0.96rem;
   color: var(--text-sub);
 }
 
@@ -1503,25 +1514,26 @@ button.tile-unit:hover:not(:disabled) {
 
 .tut-arena {
   flex: 1 1 auto;
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-around;
+  justify-content: space-evenly;
   align-items: center;
-  gap: 14px;
-  padding: 14px 16px;
-  border-radius: 18px;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 16px;
   background: radial-gradient(ellipse at center, rgba(24, 92, 70, 0.5), rgba(8, 36, 28, 0.72));
   border: 1.5px solid var(--border-gold);
 }
 
 .tut-prompt-badge {
-  padding: 10px 22px;
+  padding: 7px 18px;
   border-radius: 999px;
   background: rgba(0, 0, 0, 0.45);
   border: 1.5px solid var(--border-gold);
   color: var(--gold-bright);
   font-weight: 900;
-  font-size: 1.08rem;
+  font-size: 1rem;
   text-align: center;
 }
 
@@ -1529,20 +1541,83 @@ button.tile-unit:hover:not(:disabled) {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 36px;
+  gap: 28px;
 }
 
 .tut-slot-box {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 5px;
 }
 
 .tut-slot-label {
-  font-size: 0.98rem;
+  font-size: 0.92rem;
   color: var(--text-sub);
   font-weight: 800;
+}
+
+.tut-play-dropzone {
+  min-width: clamp(66px, 9.5dvh, 88px);
+  min-height: clamp(92px, 16.5dvh, 138px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed rgba(230, 194, 122, 0.45);
+  border-radius: 13px;
+  padding: 6px;
+}
+
+.tut-slot-tiles {
+  min-height: clamp(90px, 16dvh, 134px);
+}
+
+/* 教學對決區（第 3 關比大小、第 5 關實戰演練）依視窗高度自適應，確保上下兩排與按鈕完整呈現 */
+.tut-versus .domino-tile {
+  width: clamp(46px, 8.2dvh, 72px);
+  height: clamp(86px, 15.2dvh, 132px);
+  padding: 5px;
+}
+
+.tut-hand-row {
+  padding-top: 10px;
+}
+
+.tut-hand-row .domino-tile {
+  width: clamp(50px, 9dvh, 78px);
+  height: clamp(94px, 16.8dvh, 144px);
+  padding: 5px;
+}
+
+.tut-hand-row .tile-unit.domino-tile--selected {
+  transform: translateY(-12px) !important;
+}
+
+.tut-tray-row .domino-tile {
+  width: clamp(62px, 11dvh, 92px);
+  height: clamp(114px, 20.5dvh, 170px);
+}
+
+/* 找牌小測驗 21 張總覽：精巧高度讓文子與武子同頁完整呈現 */
+.tut-quiz-row .domino-tile {
+  width: clamp(42px, 6.4dvh, 58px);
+  height: clamp(78px, 11.8dvh, 108px);
+  padding: 4px;
+  border-radius: 9px;
+}
+
+.tut-action-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.tut-action-row .action-btn,
+.tut-action-row .primary-btn {
+  min-height: 46px;
+  padding: 0 20px;
+  font-size: 1rem;
 }
 
 .tutorial-footer {
@@ -1550,16 +1625,23 @@ button.tile-unit:hover:not(:disabled) {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding: 12px 24px 16px;
+  gap: 12px;
+  padding: 8px 20px 10px;
   background: rgba(6, 24, 19, 0.88);
   border-top: 1.5px solid var(--border-gold);
+}
+
+.tutorial-footer .ctrl-btn--lg,
+.tutorial-footer .primary-btn--compact {
+  min-height: 44px;
+  padding: 0 18px;
+  font-size: 0.98rem;
 }
 
 .tut-feedback-bar {
   flex: 1 1 auto;
   text-align: center;
-  font-size: 1.1rem;
+  font-size: 1.02rem;
   font-weight: 900;
   color: var(--gold-bright);
 }

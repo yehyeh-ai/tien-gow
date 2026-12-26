@@ -350,9 +350,9 @@
 
           <div class="tut-panel" style="flex:1 1 auto;">
             <h3 class="tut-panel__title"><span>文子（11 種・每種 2 張相同，共 22 張）</span></h3>
-            <div id="tut-quiz-civil" class="tut-tile-row"></div>
-            <h3 class="tut-panel__title" style="margin-top:8px;"><span>武子（10 張・各 1 張，共 10 張）</span></h3>
-            <div id="tut-quiz-military" class="tut-tile-row"></div>
+            <div id="tut-quiz-civil" class="tut-tile-row tut-quiz-row"></div>
+            <h3 class="tut-panel__title" style="margin-top:6px;"><span>武子（10 張・各 1 張，共 10 張）</span></h3>
+            <div id="tut-quiz-military" class="tut-tile-row tut-quiz-row"></div>
           </div>
         </div>
       `;
@@ -435,15 +435,15 @@
             <div style="font-size:1.6rem; color:var(--gold); font-weight:900;">VS</div>
             <div class="tut-slot-box">
               <span class="tut-slot-label">您的選擇</span>
-              <div id="tut-l3-my-slot" style="min-width:96px; min-height:158px; display:flex; align-items:center; justify-content:center; border:2px dashed rgba(230,194,122,0.45); border-radius:14px; padding:8px;">
-                <span style="font-size:0.95rem; color:var(--text-muted); font-weight:700;">點選下方手牌</span>
+              <div id="tut-l3-my-slot" class="tut-play-dropzone">
+                <span style="font-size:0.9rem; color:var(--text-muted); font-weight:700;">點選下方手牌</span>
               </div>
             </div>
           </div>
 
-          <div style="display:flex; flex-direction:column; align-items:center; gap:10px; width:100%;">
-            <div id="tut-l3-hand" class="tut-tile-row"></div>
-            ${sc.needSluff && !isAllDone ? `<button type="button" id="tut-l3-sluff-btn" class="action-btn action-btn--sluff" ${lesson3SelectedId ? '' : 'disabled'}>確認墊牌（蓋牌棄權）</button>` : ''}
+          <div style="display:flex; flex-direction:column; align-items:center; gap:8px; width:100%;">
+            <div id="tut-l3-hand" class="tut-tile-row tut-hand-row"></div>
+            ${sc.needSluff && !isAllDone ? `<div class="tut-action-row"><button type="button" id="tut-l3-sluff-btn" class="action-btn action-btn--sluff" ${lesson3SelectedId ? '' : 'disabled'}>確認墊牌（蓋牌棄權）</button></div>` : ''}
           </div>
         </div>
       </div>
@@ -547,9 +547,9 @@
         <div class="tut-arena">
           <div class="tut-prompt-badge">${isAllDone ? '🎉 您已掌握雙張組合！點擊「下一關」體驗實戰小演練。' : sc.prompt}</div>
 
-          <div id="tut-l4-tray" class="tut-tile-row" style="gap:16px;"></div>
+          <div id="tut-l4-tray" class="tut-tile-row tut-tray-row" style="gap:14px;"></div>
 
-          <div style="display:flex; gap:12px;">
+          <div class="tut-action-row">
             <button type="button" id="tut-l4-clear" class="action-btn action-btn--ghost" ${lesson4SelectedIds.length === 0 || isAllDone ? 'disabled' : ''}>重新選擇</button>
             <button type="button" id="tut-l4-submit" class="action-btn action-btn--primary" ${lesson4SelectedIds.length !== 2 || isAllDone ? 'disabled' : ''}>驗證組合（已選 ${lesson4SelectedIds.length}/2）</button>
           </div>
@@ -692,17 +692,17 @@
           <div class="tut-versus">
             <div class="tut-slot-box">
               <span class="tut-slot-label">教學對手（剩 ${g.aiHand.length} 張）</span>
-              <div id="tut-l5-ai-slot" class="trick-slot__tiles" style="min-height:132px;"></div>
+              <div id="tut-l5-ai-slot" class="trick-slot__tiles tut-slot-tiles"></div>
             </div>
             <div class="tut-slot-box">
               <span class="tut-slot-label">您的出牌</span>
-              <div id="tut-l5-my-slot" class="trick-slot__tiles" style="min-height:132px;"></div>
+              <div id="tut-l5-my-slot" class="trick-slot__tiles tut-slot-tiles"></div>
             </div>
           </div>
 
-          <div style="display:flex; flex-direction:column; align-items:center; gap:10px; width:100%;">
-            <div id="tut-l5-hand" class="tut-tile-row"></div>
-            <div style="display:flex; gap:10px;">
+          <div style="display:flex; flex-direction:column; align-items:center; gap:8px; width:100%;">
+            <div id="tut-l5-hand" class="tut-tile-row tut-hand-row"></div>
+            <div class="tut-action-row">
               ${g.finished
                 ? `<button type="button" id="tut-l5-go-easy" class="primary-btn primary-btn--gold">完成教學・開始新手簡易玩法 →</button>`
                 : `
