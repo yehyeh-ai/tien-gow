@@ -1989,12 +1989,9 @@ button.tile-unit:hover:not(:disabled) {
   .card-tour-stage {
     grid-template-columns: 1fr;
   }
-  .mode-grid {
+  .home-main {
     overflow-y: auto;
-  }
-  .home-main,
-  .intro-main {
-    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     justify-content: flex-start;
   }
   .settings-grid,
@@ -2010,5 +2007,694 @@ button.tile-unit:hover:not(:disabled) {
   .hero-copy,
   .intro-hero-copy {
     text-align: center;
+  }
+}
+
+/* ==================== 手機直向完整適配（<= 680px） ==================== */
+
+@media (max-width: 680px) {
+  html,
+  body {
+    font-size: calc(14px * var(--ui-scale));
+  }
+
+  /* 頂部工具列精簡不擠壓 */
+  .top-bar {
+    padding: 6px 10px;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .top-bar__left,
+  .top-bar__actions {
+    gap: 5px;
+  }
+
+  .brand-chip {
+    padding: 5px 10px;
+    font-size: 0.82rem;
+  }
+
+  .ctrl-btn {
+    min-height: 36px;
+    padding: 0 9px;
+    border-radius: 9px;
+    font-size: 0.82rem;
+    gap: 4px;
+  }
+
+  .ctrl-btn__icon {
+    font-size: 1rem;
+  }
+
+  /* 手機頂部輔助按鈕只顯示圖示，保留首頁與主要文字 */
+  .top-bar__actions .ctrl-btn .ctrl-btn__text {
+    display: none;
+  }
+
+  .top-bar__actions .primary-btn--compact {
+    min-height: 36px;
+    padding: 0 11px;
+    font-size: 0.82rem;
+    border-radius: 9px;
+  }
+
+  .mode-pill {
+    padding: 4px 10px;
+    font-size: 0.8rem;
+  }
+
+  .round-meta {
+    font-size: 0.8rem;
+  }
+
+  /* 主選單手機排版 */
+  .home-main {
+    padding: 12px 14px 20px;
+    gap: 14px;
+  }
+
+  .hero-tiles {
+    gap: 8px;
+  }
+
+  .hero-tiles .domino-tile--md,
+  .intro-origin-tiles .domino-tile--md {
+    width: 48px;
+    height: 88px;
+    padding: 4px;
+    border-radius: 9px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.92rem;
+  }
+
+  .mode-grid {
+    gap: 12px;
+  }
+
+  .mode-card {
+    padding: 16px;
+    gap: 10px;
+  }
+
+  .mode-card__title {
+    font-size: 1.32rem;
+  }
+
+  .primary-btn {
+    min-height: 48px;
+    font-size: 1rem;
+  }
+
+  /* 教學 5 關步進列：單行緊湊橫排不佔多行高度 */
+  .tutorial-stepper {
+    order: 3;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 5px;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+
+  .tutorial-stepper::-webkit-scrollbar {
+    display: none;
+  }
+
+  .step-tab {
+    flex: 1 0 auto;
+    justify-content: center;
+    padding: 5px 8px;
+    gap: 4px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+
+  .step-tab__num {
+    width: 20px;
+    height: 20px;
+    font-size: 0.74rem;
+  }
+
+  .tutorial-stage {
+    padding: 6px 8px;
+  }
+
+  .tut-card,
+  .tut-card--compact {
+    padding: 10px 12px;
+    gap: 8px;
+    border-radius: 14px;
+  }
+
+  .tut-title {
+    font-size: 1.18rem;
+  }
+
+  .tut-sub {
+    font-size: 0.86rem;
+  }
+
+  .intro-origin-tiles {
+    gap: 8px;
+  }
+
+  .intro-title {
+    font-size: 1.65rem;
+  }
+
+  .origin-card {
+    padding: 12px 14px;
+  }
+
+  .origin-card__title {
+    font-size: 1.12rem;
+  }
+
+  /* 逐張認牌手機直向配置 */
+  .card-tour-stage {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .domino-tile--xl {
+    width: 78px;
+    height: 144px;
+    padding: 7px;
+    border-radius: 13px;
+  }
+
+  .card-tour-info {
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+  }
+
+  .tour-meta-row {
+    justify-content: center;
+  }
+
+  .tour-title {
+    font-size: 1.55rem;
+  }
+
+  .tour-points {
+    font-size: 0.92rem;
+  }
+
+  .tour-hint {
+    font-size: 0.9rem;
+    padding: 9px 12px;
+    text-align: left;
+    width: 100%;
+  }
+
+  .tour-controls {
+    justify-content: center;
+    width: 100%;
+    gap: 6px;
+  }
+
+  .tour-controls .ctrl-btn--lg,
+  .tour-controls .primary-btn {
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 0.88rem;
+  }
+
+  .card-tour-index {
+    padding: 8px 10px;
+  }
+
+  .tour-index-label {
+    min-width: 0;
+    width: 100%;
+    font-size: 0.8rem;
+  }
+
+  .tour-pill {
+    padding: 4px 8px;
+    font-size: 0.78rem;
+  }
+
+  /* 教學對決區與找牌測驗手機排版 */
+  .tut-arena {
+    padding: 8px;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+
+  .tut-prompt-badge {
+    font-size: 0.88rem;
+    padding: 6px 12px;
+    border-radius: 14px;
+  }
+
+  .tut-versus {
+    gap: 16px;
+  }
+
+  .tut-versus .domino-tile {
+    width: 50px;
+    height: 92px;
+  }
+
+  .tut-play-dropzone {
+    min-width: 60px;
+    min-height: 96px;
+  }
+
+  .tut-slot-tiles {
+    min-height: 94px;
+  }
+
+  .tut-hand-row {
+    gap: 8px;
+    padding-top: 8px;
+  }
+
+  .tut-hand-row .domino-tile {
+    width: clamp(46px, 16vw, 62px);
+    height: clamp(82px, 13.5dvh, 112px);
+  }
+
+  .tut-tray-row {
+    gap: 8px !important;
+  }
+
+  .tut-tray-row .domino-tile {
+    width: clamp(46px, 14vw, 60px);
+    height: clamp(84px, 14dvh, 110px);
+  }
+
+  .tut-quiz-row {
+    gap: 7px;
+  }
+
+  .tut-quiz-row .domino-tile {
+    width: 40px;
+    height: 74px;
+    padding: 3px;
+  }
+
+  .tut-tile-row {
+    gap: 8px;
+  }
+
+  .tutorial-footer {
+    flex-wrap: wrap;
+    padding: 6px 10px 8px;
+    gap: 6px;
+  }
+
+  .tut-feedback-bar {
+    order: -1;
+    flex: 1 0 100%;
+    font-size: 0.86rem;
+    line-height: 1.35;
+  }
+
+  .tutorial-footer .ctrl-btn--lg,
+  .tutorial-footer .primary-btn--compact {
+    flex: 1 1 44%;
+    min-height: 40px;
+    padding: 0 10px;
+    font-size: 0.88rem;
+  }
+
+  /* ===== 對局牌桌手機直向：三家置頂列 ＋ 中央牌桌滿寬 ===== */
+  .table-arena {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas:
+      "west north east"
+      "center center center";
+    gap: 6px;
+    padding: 6px 8px 4px;
+  }
+
+  .table-arena[data-players="2"] {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "north"
+      "center";
+  }
+
+  .seat-card {
+    min-width: 0;
+    width: 100%;
+    padding: 6px 6px;
+    gap: 3px;
+    border-radius: 10px;
+  }
+
+  .seat--north .seat-card {
+    flex-direction: column;
+    gap: 3px;
+    padding: 6px 8px;
+  }
+
+  .table-arena[data-players="2"] .seat--north .seat-card {
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .seat-name {
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .dealer-badge {
+    padding: 1px 5px;
+    font-size: 0.68rem;
+  }
+
+  .seat-stats {
+    gap: 6px;
+    font-size: 0.74rem;
+  }
+
+  .seat-stats strong {
+    font-size: 0.82rem;
+  }
+
+  .mini-hand-backs {
+    gap: 2px;
+  }
+
+  .mini-back-dot {
+    width: 7px;
+    height: 12px;
+    border-radius: 2px;
+  }
+
+  .table-center {
+    padding: 6px 8px;
+    border-radius: 16px;
+  }
+
+  .table-banner {
+    padding: 4px 12px;
+    font-size: 0.84rem;
+  }
+
+  .trick-req {
+    padding: 4px 10px;
+    font-size: 0.78rem;
+  }
+
+  .trick-slots {
+    gap: 4px 6px;
+  }
+
+  .trick-slot {
+    min-height: 54px;
+    gap: 2px;
+  }
+
+  .trick-slot .domino-tile--sm {
+    width: clamp(34px, 9.5vw, 46px);
+    height: clamp(62px, 10dvh, 84px);
+    padding: 3px;
+    border-radius: 7px;
+  }
+
+  .table-arena[data-players="2"] .trick-slot .domino-tile--sm {
+    width: clamp(46px, 13vw, 60px);
+    height: clamp(84px, 13.5dvh, 110px);
+  }
+
+  .trick-slot .domino-tile--xs {
+    width: 30px;
+    height: 56px;
+    padding: 2px;
+    border-radius: 6px;
+  }
+
+  .trick-slot__tag {
+    padding: 2px 7px;
+    font-size: 0.72rem;
+  }
+
+  .trick-center-badge {
+    padding: 5px 10px;
+    border-radius: 10px;
+  }
+
+  .trick-center-badge__title {
+    font-size: 0.68rem;
+  }
+
+  .trick-center-badge strong {
+    font-size: 0.82rem;
+  }
+
+  /* 底部玩家操作區與 4×2 自適應手牌 */
+  .player-dock {
+    padding: 6px 8px 8px;
+    gap: 6px;
+  }
+
+  .dock-toolbar {
+    gap: 6px;
+  }
+
+  .player-status-chip {
+    padding: 5px 10px;
+    gap: 8px;
+    font-size: 0.82rem;
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .player-status-chip strong {
+    font-size: 0.9rem;
+  }
+
+  .selection-status {
+    flex: 1 0 100%;
+    padding: 5px 10px;
+    font-size: 0.84rem;
+    border-radius: 9px;
+  }
+
+  .dock-actions {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .action-btn {
+    flex: 1 1 auto;
+    min-height: 40px;
+    min-width: 0;
+    padding: 0 10px;
+    font-size: 0.88rem;
+    border-radius: 10px;
+  }
+
+  .player-hand {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: center;
+    justify-items: center;
+    align-items: end;
+    row-gap: 8px;
+    column-gap: 10px;
+    min-height: auto;
+    padding: 8px 4px 2px;
+  }
+
+  .player-hand .domino-tile--lg {
+    width: clamp(50px, 17vw, 68px);
+    height: clamp(72px, 10.6dvh, 96px);
+    padding: 4px;
+    border-radius: 9px;
+  }
+
+  .player-hand .tile-unit.domino-tile--selected {
+    transform: translateY(-10px) !important;
+  }
+
+  .tile-ext-label {
+    padding: 2px 6px;
+    font-size: 0.72rem;
+    gap: 2px;
+  }
+
+  .tile-ext-label__cat {
+    font-size: 0.64rem;
+  }
+
+  /* 彈窗手機適配 */
+  .modal-backdrop {
+    padding: 8px;
+  }
+
+  .modal-card {
+    max-height: 94dvh;
+    border-radius: 16px;
+  }
+
+  .modal-header {
+    padding: 12px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .modal-title {
+    font-size: 1.2rem;
+  }
+
+  .modal-close {
+    width: 36px;
+    height: 36px;
+    font-size: 1.05rem;
+  }
+
+  .modal-body {
+    padding: 12px 14px;
+  }
+
+  .modal-footer {
+    padding: 10px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .setting-row {
+    padding: 10px 12px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .ref-tabs {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .ref-tab {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 7px 8px;
+    font-size: 0.84rem;
+  }
+
+  .ref-grid {
+    grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+    gap: 8px;
+  }
+
+  .ref-combo-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 12px;
+  }
+
+  .result-table {
+    font-size: 0.84rem;
+  }
+
+  .result-table th,
+  .result-table td {
+    padding: 7px 4px;
+  }
+}
+
+/* ==================== 手機橫向超矮視窗適配（高度 <= 480px） ==================== */
+
+@media (max-height: 480px) and (orientation: landscape) {
+  html,
+  body {
+    font-size: calc(13px * var(--ui-scale));
+  }
+
+  .top-bar {
+    padding: 4px 10px;
+    gap: 6px;
+  }
+
+  .ctrl-btn {
+    min-height: 32px;
+    padding: 0 9px;
+    font-size: 0.8rem;
+  }
+
+  .top-bar__actions .ctrl-btn .ctrl-btn__text {
+    display: none;
+  }
+
+  .step-tab {
+    padding: 4px 8px;
+    font-size: 0.78rem;
+  }
+
+  .step-tab__num {
+    width: 18px;
+    height: 18px;
+    font-size: 0.72rem;
+  }
+
+  .tutorial-footer {
+    padding: 4px 12px;
+  }
+
+  .tutorial-footer .ctrl-btn--lg,
+  .tutorial-footer .primary-btn--compact {
+    min-height: 34px;
+    padding: 0 12px;
+    font-size: 0.84rem;
+  }
+
+  .player-dock {
+    padding: 4px 10px 6px;
+    gap: 4px;
+  }
+
+  .action-btn {
+    min-height: 34px;
+    padding: 0 12px;
+    font-size: 0.84rem;
+  }
+
+  .player-hand {
+    min-height: 82px;
+    padding: 8px 4px 2px;
+    gap: 6px;
+  }
+
+  .player-hand .domino-tile--lg {
+    width: 42px;
+    height: 74px;
+    padding: 3px;
+  }
+
+  .table-arena {
+    grid-template-columns: 126px minmax(0, 1fr) 126px;
+    padding: 4px 8px;
+    gap: 4px 8px;
+  }
+
+  .seat-card {
+    min-width: 112px;
+    padding: 4px 6px;
+    gap: 2px;
+  }
+
+  .mini-hand-backs {
+    display: none;
+  }
+
+  .trick-slot .domino-tile--sm {
+    width: 34px;
+    height: 62px;
+    padding: 2px;
   }
 }
